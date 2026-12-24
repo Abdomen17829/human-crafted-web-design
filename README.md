@@ -37,6 +37,8 @@ It does **not** try to hide AI authorship or game AI detectors. It addresses the
 
 ## Showcase
 
+![Five project previews: FORM / 01, ARCA, STRATA, CIRCA, and KŌRA](docs/assets/showcase-preview.svg)
+
 | Project | Direction | Demonstrates |
 |---|---|---|
 | [ARCA](showcase/sites/arca/) | Architecture / editorial | Restrained typography, spatial composition, warm materials |
