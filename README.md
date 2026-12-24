@@ -39,13 +39,13 @@ It does **not** try to hide AI authorship or game AI detectors. It addresses the
 
 | Project | Direction | Demonstrates |
 |---|---|---|
-| ARCA | Architecture / editorial | Restrained typography, spatial composition, warm materials |
-| MIZAN | Arabic commerce / RTL | Arabic-first hierarchy, filtering, cart interactions |
-| STRATA | SaaS / analytics | Dense information, data visualization, dashboard patterns |
-| CIRCA | Culture / experimental | Expressive typography, event discovery, ticket-form prototype |
-| KŌRA | Product / industrial | Product storytelling and interactive CSS 3D-style object |
+| [ARCA](showcase/sites/arca/) | Architecture / editorial | Restrained typography, spatial composition, warm materials |
+| [MIZAN](showcase/sites/mizan/) | Arabic commerce / RTL | Arabic-first hierarchy, filtering, cart interactions |
+| [STRATA](showcase/sites/strata/) | SaaS / analytics | Dense information, data visualization, dashboard patterns |
+| [CIRCA](showcase/sites/circa/) | Culture / experimental | Expressive typography, event discovery, ticket-form prototype |
+| [KŌRA](showcase/sites/kora/) | Product / industrial | Product storytelling and interactive CSS 3D-style object |
 
-Open `showcase/index.html` locally, or publish the `showcase/` directory with GitHub Pages.
+Open the [showcase index](showcase/index.html) locally, or publish the `showcase/` directory with [GitHub Pages](docs/GITHUB_SETUP.md). The expected live URL is [abdomen17829.github.io/human-crafted-web-design](https://abdomen17829.github.io/human-crafted-web-design/) once Pages is enabled.
 
 ## Install
 
@@ -69,8 +69,8 @@ Example prompt:
 Requires Python 3.10+ and no third-party packages.
 
 ```bash
-python human-crafted-web-design/scripts/quality_audit.py .
-python human-crafted-web-design/scripts/quality_audit.py . --json
+python human-crafted-web-design/scripts/quality_audit.py showcase
+python human-crafted-web-design/scripts/quality_audit.py showcase --json
 ```
 
 This is a fast static check—not a replacement for browser, keyboard, screen-reader, or performance testing.

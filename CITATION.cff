@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use Human-Crafted Web Design in your work, please cite it."
+title: "Human-Crafted Web Design"
+version: 2.0.0
+date-released: 2026-12-25
+authors:
+  - family-names: Esmail
+    given-names: Abdo
+repository-code: "https://github.com/Abdomen17829/human-crafted-web-design"
+license: MIT
