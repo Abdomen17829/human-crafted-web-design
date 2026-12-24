@@ -1,1 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760"><rect width="1400" height="760" fill="#111310"/><text x="62" y="72" fill="#ff9856" font-family="Arial" font-size="16" letter-spacing="5">FORM / 01 — ONE BRIEF. FIVE WORLDS.</text><g font-family="Arial" font-weight="bold"><rect x="62" y="120" width="610" height="270" fill="#e9e5d9"/><text x="95" y="290" fill="#26342d" font-size="92">ARCA</text><rect x="700" y="120" width="638" height="270" fill="#dfd3ba"/><text x="745" y="290" fill="#533c27" font-size="80">مِيزان</text><rect x="62" y="416" width="390" height="260" fill="#132431"/><text x="90" y="560" fill="#b8d5ef" font-size="58">STRATA</text><rect x="470" y="416" width="430" height="260" fill="#e6f36c"/><text x="500" y="560" fill="#161616" font-size="76">CIRCA!</text><rect x="918" y="416" width="420" height="260" fill="#d6ddd2"/><text x="955" y="560" fill="#29342b" font-size="76">KŌRA</text></g><text x="64" y="720" fill="#a7aaa1" font-family="Arial" font-size="15" letter-spacing="3">HUMAN-CRAFTED WEB DESIGN / DESIGN INTELLIGENCE 2.0</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
+<title id="title">FORM 01 — Human-Crafted Web Design Showcase</title>
+<desc id="desc">Five visual previews: FORM portfolio index, ARCA architecture studio, STRATA analytics dashboard, CIRCA culture festival, and KORA product launch. The MIZAN Arabic commerce preview is intentionally omitted.</desc>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+  <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5ff57"/><stop offset="1" stop-color="#6f9e22"/></linearGradient>
+  <linearGradient id="arcabg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0eee3"/><stop offset="1" stop-color="#d8ddce"/></linearGradient>
+  <linearGradient id="headphone" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#18231e"/><stop offset=".55" stop-color="#56645a"/><stop offset="1" stop-color="#202b24"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".32"/></filter>
+</defs>
+<rect width="1600" height="1040" fill="#0e100f"/><rect width="1600" height="1040" fill="url(#grid)"/>
+<path d="M50 48h34v5H50z" fill="#ff8147"/>
+<text x="105" y="72" fill="#f4f1e9" font-family="Arial,sans-serif" font-weight="700" font-size="50" letter-spacing="-2">FORM / 01</text>
+<text x="108" y="108" fill="#ff9a63" font-family="monospace" font-size="14" letter-spacing="2">FOUR SITE DIRECTIONS + THE SHOWCASE INDEX</text>
+<text x="1548" y="71" text-anchor="end" fill="#a9afa9" font-family="monospace" font-size="13" letter-spacing="2">HUMAN-CRAFTED WEB DESIGN · 2.0</text>
+
+<!-- FORM portfolio index -->
+<g transform="translate(50 155)" filter="url(#shadow)">
+ <rect width="480" height="330" rx="12" fill="#171a18" stroke="#414844"/>
+ <rect x="1" y="1" width="478" height="328" rx="11" fill="url(#grid)"/>
+ <text x="24" y="30" fill="#d7d8cf" font-family="monospace" font-size="10">F / 01</text><text x="456" y="30" text-anchor="end" fill="#8e958d" font-family="monospace" font-size="9">INDEPENDENT DIGITAL EXPERIENCES</text>
+ <path d="M24 48H456" stroke="#414844"/>
+ <text x="24" y="113" fill="#f5f3eb" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-3">One brief.</text>
+ <text x="24" y="160" fill="#f5f3eb" font-family="Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-3">Five <tspan fill="#caff55" font-style="italic">worlds.</tspan></text>
+ <text x="25" y="191" fill="#a9afa9" font-family="Arial,sans-serif" font-size="11">Different visual languages. Different interaction models.</text>
+ <text x="25" y="207" fill="#a9afa9" font-family="Arial,sans-serif" font-size="11">One deliberate design process.</text>
+ <rect x="310" y="78" width="136" height="126" fill="#222822" stroke="#3d493d"/>
+ <circle cx="376" cy="140" r="42" fill="url(#orb)"/>
+ <ellipse cx="376" cy="140" rx="59" ry="19" fill="none" stroke="#d5ff57" stroke-opacity=".7" transform="rotate(-24 376 140)"/>
+ <path d="M24 232H456" stroke="#414844"/>
+ <text x="24" y="269" fill="#f5f3eb" font-family="Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-1">Different by design.</text>
+ <rect x="24" y="288" width="78" height="18" rx="9" fill="#caff55"/><text x="63" y="301" text-anchor="middle" fill="#171a18" font-family="monospace" font-size="8">ALL PROJECTS</text>
+ <text x="456" y="303" text-anchor="end" fill="#8d958c" font-family="monospace" font-size="8">5 CONCEPTS / 4 DIRECTIONS</text>
+</g>
+<text x="52" y="515" fill="#f1eee6" font-family="Arial,sans-serif" font-size="22" font-weight="700">FORM / 01</text>
+<text x="52" y="538" fill="#a9afa9" font-family="monospace" font-size="12">Portfolio index</text>
+
+<!-- ARCA architecture -->
+<g transform="translate(560 155)" filter="url(#shadow)">
+ <rect width="480" height="330" rx="12" fill="url(#arcabg)" stroke="#aab3a4"/>
+ <text x="23" y="30" fill="#24332b" font-family="Georgia,serif" font-size="19" font-weight="700">ARCA</text>
+ <text x="455" y="28" text-anchor="end" fill="#526354" font-family="monospace" font-size="9">WORK　STUDIO　CONTACT</text>
+ <path d="M20 46H460" stroke="#b5bdae"/>
+ <text x="24" y="88" fill="#697b68" font-family="monospace" font-size="9" letter-spacing="1.5">INDEPENDENT ARCHITECTURE PRACTICE / 01</text>
+ <text x="24" y="147" fill="#202b24" font-family="Georgia,serif" font-size="43" letter-spacing="-2">Architecture</text>
+ <text x="24" y="190" fill="#202b24" font-family="Georgia,serif" font-size="43" letter-spacing="-2">for the <tspan font-style="italic" fill="#6c7d68">in-</tspan></text>
+ <text x="24" y="232" fill="#6c7d68" font-family="Georgia,serif" font-size="43" font-style="italic" letter-spacing="-2">between.</text>
+ <text x="25" y="258" fill="#566357" font-family="Arial,sans-serif" font-size="10">We shape spaces that sit quietly between</text><text x="25" y="273" fill="#566357" font-family="Arial,sans-serif" font-size="10">the built and the natural.</text>
+ <rect x="255" y="66" width="205" height="230" fill="#d4d9ca"/>
+ <path d="M274 295V125L333 96L390 111V295Z" fill="#526855"/>
+ <path d="M285 145H377M285 169H377M285 193H377M285 217H377M285 241H377M285 265H377" stroke="#cbd2c3" stroke-width="4"/>
+ <path d="M396 295V176L438 156V295Z" fill="#98a590"/>
+ <circle cx="420" cy="98" r="24" fill="#f4efd7"/>
+ <path d="M255 296H460" stroke="#a5ae9d"/>
+</g>
+<text x="562" y="515" fill="#f1eee6" font-family="Arial,sans-serif" font-size="22" font-weight="700">ARCA</text>
+<text x="562" y="538" fill="#a9afa9" font-family="monospace" font-size="12">Architecture / Editorial</text>
+
+<!-- STRATA analytics -->
+<g transform="translate(1070 155)" filter="url(#shadow)">
+ <rect width="480" height="330" rx="12" fill="#0f1b25" stroke="#344a5a"/>
+ <rect width="116" height="330" rx="12" fill="#0a131b"/><rect x="115" width="1" height="330" fill="#2a3b49"/>
+ <text x="19" y="31" fill="#f0f5f7" font-family="Arial,sans-serif" font-weight="700" font-size="17">STRA<tspan fill="#77d4ce">TA</tspan></text>
+ <text x="18" y="70" fill="#7e95a4" font-family="monospace" font-size="9">WORKSPACE</text>
+ <rect x="10" y="85" width="96" height="28" rx="5" fill="#173246"/><text x="24" y="103" fill="#ecf4f7" font-family="Arial,sans-serif" font-size="10">Overview</text>
+ <text x="24" y="139" fill="#8296a2" font-family="Arial,sans-serif" font-size="10">Acquisition</text><text x="24" y="168" fill="#8296a2" font-family="Arial,sans-serif" font-size="10">Reports</text><text x="24" y="197" fill="#8296a2" font-family="Arial,sans-serif" font-size="10">Settings</text>
+ <text x="137" y="32" fill="#ecf4f7" font-family="Arial,sans-serif" font-size="19" font-weight="700">Analytics overview</text>
+ <text x="137" y="49" fill="#8fa4b2" font-family="Arial,sans-serif" font-size="9">Track performance across your workspace.</text>
+ <g fill="#172a38" stroke="#304657">
+ <rect x="136" y="65" width="96" height="61" rx="6"/><rect x="242" y="65" width="96" height="61" rx="6"/><rect x="348" y="65" width="112" height="61" rx="6"/>
+ <rect x="136" y="140" width="207" height="160" rx="6"/><rect x="352" y="140" width="108" height="160" rx="6"/>
+ </g>
+ <g fill="#92a6b3" font-family="Arial,sans-serif" font-size="8"><text x="148" y="82">ACTIVE USERS</text><text x="254" y="82">CONVERSION</text><text x="360" y="82">SESSIONS</text></g>
+ <g fill="#f0f5f7" font-family="Arial,sans-serif" font-size="22" font-weight="700"><text x="148" y="111">24.8K</text><text x="254" y="111">4.82%</text><text x="360" y="111">68.2K</text></g>
+ <path d="M151 269L171 250L188 255L207 216L226 232L245 197L265 207L286 181L306 193L328 169" fill="none" stroke="#77d4ce" stroke-width="3"/>
+ <path d="M151 282H328M151 245H328M151 208H328M151 171H328" stroke="#344d5e" stroke-width="1" stroke-dasharray="3 5"/>
+ <text x="365" y="164" fill="#9cb0bd" font-family="Arial,sans-serif" font-size="9">TOP SOURCES</text>
+ <g fill="#77d4ce"><rect x="366" y="181" width="67" height="7" rx="3"/><rect x="366" y="211" width="53" height="7" rx="3"/><rect x="366" y="241" width="42" height="7" rx="3"/></g>
+</g>
+<text x="1072" y="515" fill="#f1eee6" font-family="Arial,sans-serif" font-size="22" font-weight="700">STRATA</text>
+<text x="1072" y="538" fill="#a9afa9" font-family="monospace" font-size="12">Analytics dashboard</text>
+
+<!-- CIRCA festival -->
+<g transform="translate(255 610)" filter="url(#shadow)">
+ <rect width="650" height="300" rx="12" fill="#293bd3" stroke="#6977ed"/>
+ <text x="26" y="31" fill="#fff9eb" font-family="Arial,sans-serif" font-weight="700" font-size="18">CIRCA®</text>
+ <text x="624" y="30" text-anchor="end" fill="#fff9eb" font-family="monospace" font-size="10">FESTIVAL　PROGRAM　THE CITY</text>
+ <path d="M22 48H628" stroke="#aab4ff" stroke-opacity=".5"/>
+ <text x="27" y="130" fill="#fff9ed" font-family="Arial,sans-serif" font-size="75" font-weight="900" letter-spacing="-5">CITY IN</text>
+ <text x="27" y="202" fill="#f4e65b" font-family="Arial,sans-serif" font-size="75" font-weight="900" letter-spacing="-5">MOTION.</text>
+ <text x="30" y="232" fill="#f8f1d9" font-family="Arial,sans-serif" font-size="11">A festival of music, ideas, moving images, and public space.</text>
+ <g transform="translate(440 70) rotate(8)">
+  <rect width="160" height="177" fill="#ff8eaa" stroke="#131523" stroke-width="3"/>
+  <circle cx="80" cy="75" r="50" fill="#f3e65e" stroke="#16182c" stroke-width="3"/>
+  <circle cx="80" cy="75" r="22" fill="#293bd3" stroke="#16182c" stroke-width="3"/>
+  <text x="80" y="144" text-anchor="middle" fill="#181a2a" font-family="Arial,sans-serif" font-size="18" font-weight="900">MOVE</text>
+  <text x="80" y="161" text-anchor="middle" fill="#181a2a" font-family="Arial,sans-serif" font-size="14" font-weight="900">YOUR CITY.</text>
+ </g>
+ <rect x="0" y="263" width="650" height="37" fill="#f3e65e"/>
+ <text x="25" y="286" fill="#16181e" font-family="monospace" font-size="10" font-weight="700">THREE DAYS / FOUR STAGES / NO SINGLE WAY TO EXPERIENCE IT</text>
+</g>
+<text x="257" y="940" fill="#f1eee6" font-family="Arial,sans-serif" font-size="22" font-weight="700">CIRCA</text>
+<text x="257" y="963" fill="#a9afa9" font-family="monospace" font-size="12">Culture festival / Event</text>
+
+<!-- KORA product -->
+<g transform="translate(925 610)" filter="url(#shadow)">
+ <rect width="650" height="300" rx="12" fill="#e8ebe2" stroke="#b9c2b6"/>
+ <text x="25" y="30" fill="#27322b" font-family="Arial,sans-serif" font-weight="700" font-size="18" letter-spacing="2">KŌRA</text>
+ <text x="625" y="30" text-anchor="end" fill="#58675d" font-family="monospace" font-size="10">DESIGN　FEATURES　DETAILS</text>
+ <path d="M22 48H628" stroke="#bcc5b9"/>
+ <text x="27" y="112" fill="#202923" font-family="Georgia,serif" font-size="50" letter-spacing="-2">Quiet by</text>
+ <text x="27" y="159" fill="#202923" font-family="Georgia,serif" font-size="50" letter-spacing="-2">design.</text>
+ <text x="29" y="191" fill="#5d6a60" font-family="Arial,sans-serif" font-size="11">Sound, considered from every angle.</text>
+ <rect x="28" y="214" width="140" height="34" rx="2" fill="#202923"/><text x="98" y="236" text-anchor="middle" fill="#eef0e8" font-family="Arial,sans-serif" font-size="10">EXPLORE PRODUCT →</text>
+ <rect x="340" y="65" width="285" height="213" fill="#d7ded3"/>
+ <path d="M403 235V153C403 96 443 75 483 75C523 75 563 96 563 153V235" fill="none" stroke="url(#headphone)" stroke-width="29" stroke-linecap="round"/>
+ <rect x="382" y="181" width="57" height="91" rx="20" fill="url(#headphone)"/>
+ <rect x="527" y="181" width="57" height="91" rx="20" fill="url(#headphone)"/>
+ <rect x="393" y="194" width="35" height="62" rx="15" fill="#26342d" stroke="#79857c"/>
+ <rect x="538" y="194" width="35" height="62" rx="15" fill="#26342d" stroke="#79857c"/>
+ <path d="M340 279H625" stroke="#aab5aa"/>
+</g>
+<text x="927" y="940" fill="#f1eee6" font-family="Arial,sans-serif" font-size="22" font-weight="700">KŌRA</text>
+<text x="927" y="963" fill="#a9afa9" font-family="monospace" font-size="12">Product launch / Industrial design</text>
+
+<path d="M50 995H1550" stroke="#414642"/>
+<text x="52" y="1022" fill="#ff9a63" font-family="monospace" font-size="12" letter-spacing="1">REAL PROJECT DIRECTIONS · INTENTIONAL VARIETY · RESPONSIVE EXPERIENCE</text>
+<text x="1548" y="1022" text-anchor="end" fill="#a9afa9" font-family="monospace" font-size="12">HCD 2.0</text>
+</svg>
