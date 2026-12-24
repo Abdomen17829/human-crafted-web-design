@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" role="img" aria-labelledby="title desc">
 <title id="title">FORM 01 — Human-Crafted Web Design Showcase</title>
-<desc id="desc">Five visual previews: FORM portfolio index, ARCA architecture studio, STRATA analytics dashboard, CIRCA culture festival, and KORA product launch. The MIZAN Arabic commerce preview is intentionally omitted.</desc>
+<desc id="desc">Five visual previews: FORM portfolio index, ARCA architecture studio, STRATA analytics dashboard, CIRCA culture festival, and KORA product launch.</desc>
 <defs>
   <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
   <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d5ff57"/><stop offset="1" stop-color="#6f9e22"/></linearGradient>
