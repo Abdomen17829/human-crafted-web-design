@@ -1,98 +1,158 @@
 # Human-Crafted Web Design
 
-**مهارة تصميم وتطوير لوكلاء البرمجة بالذكاء الاصطناعي.**  
-التوجيه الفني · أنظمة UX · الحركة · هندسة الواجهات · اختبارات المتصفح
+**استوديو تصميم وهندسة واجهات يعمل بنظام وكلاء ذكاء اصطناعي متخصصين.**  
+استراتيجية المنتج · التوجيه الفني · UX · أنظمة التصميم · الأنيميشن · 3D · Frontend · إمكانية الوصول · الاختبارات
 
 [![Quality audit](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml/badge.svg)](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml)
 [![Stars](https://img.shields.io/github/stars/Abdomen17829/human-crafted-web-design?style=social)](https://github.com/Abdomen17829/human-crafted-web-design/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> صمّم بوجهة نظر واضحة. وسلّم نتيجة عليها دليل.
+> صمّم برؤية واضحة. خلّي المتخصصين ينفّذوا. وسلّم نتيجة عليها دليل.
 
-Human-Crafted Web Design تحوّل موجز المنتج إلى اتجاه بصري متماسك، وتجربة استخدام مفهومة، وتنفيذ فعلي، وتسليم يمكن التحقق منه.
+**Human-Crafted Web Design 3.0** لم تعد مجرد Prompt واحد؛ أصبحت نظامًا منسقًا لوكلاء التصميم والهندسة، يحوّل فكرة المنتج إلى بحث ومراجع، واتجاه بصري مميز، وتجربة استخدام، ونظام تصميم، وأنيميشن هادف، وتنفيذ Frontend، واختبارات حقيقية.
 
-المشروع لا يحاول إخفاء استخدام الذكاء الاصطناعي أو خداع كواشفه. هو يعالج أسباب الواجهات النمطية: ضعف فهم المنتج، والاعتماد على الإعدادات الافتراضية، وتكرار التكوينات، والنصوص الوهمية، والحركة الزخرفية، والعناصر التي لا تعمل.
+المشروع لا يحاول إخفاء استخدام الذكاء الاصطناعي أو خداع كواشفه. هو يعالج الأسباب اللي بتطلع مواقع نمطية: ضعف فهم المنتج، الاعتماد على القوالب الافتراضية، تكرار التكوينات، المحتوى الوهمي، الحركة الزخرفية، العناصر غير المتاحة، وعدم اختبار الموقع.
 
-## ماذا تتضمن المهارة؟
+## إيه الجديد في الإصدار 3.0؟
 
-- **Art Direction:** ابتكار اتجاهات بصرية نابعة من المنتج والجمهور والمحتوى.
-- **UX Patterns:** اختيار أنماط الاستخدام حسب مهمة المستخدم، لا حسب الترند.
-- **Motion Craft:** حركة لها غرض مع مراعاة الأداء وتقليل الحركة.
-- **Frontend Engineering:** إرشادات عملية لـ HTML وCSS وReact وNext.js والأصول والأداء.
-- **Quality Gate:** تقييم موزون من 100 نقطة مع عيوب حرجة لا يمكن إخفاؤها بالمتوسط.
-- **Research Library:** مراجع للتصميم وأنظمة الواجهات والحركة و3D والجرافيك والأيقونات والخطوط.
-- **Static Audit:** أداة Python بلا اعتماديات لفحص مشكلات HTML والروابط والحقول وإمكانية الوصول الشائعة.
-- **Showcase:** خمس تجارب مواقع مستقلة بأساليب بصرية وتفاعلية مختلفة.
+- **Creative Technical Director:** وكيل رئيسي يخطط الشغل ويوزع المهام ويراجع النتائج ويتحمل مسؤولية التسليم.
+- **9 وكلاء متخصصين:** استراتيجية المنتج، البحث، التوجيه الفني، UX، الأنيميشن، هندسة الواجهة، التطوير الإبداعي و3D، إمكانية الوصول، وضمان الجودة.
+- **12 مهارة مدمجة:** كل مهارة متخصصة في مرحلة ويمكن تحميلها منفصلة بدل ما نحشر كل التعليمات في ملف ضخم.
+- **تعريفات أصلية للوكلاء:** ملفات Codex بصيغة TOML وClaude Code بصيغة Markdown، مع طريقة عمل بديلة للمنصات التي لا تدعم Subagents.
+- **مراجع بحثية وتقنية:** أنظمة تصميم، Frontend، أنيميشن، Three.js، وإدارة مصادر الصور والأصول والتراخيص.
+- **نظام Motion متكامل:** اختيار التقنية المناسبة، الأنيميشن، التفاعلات، تنظيف الموارد، ودعم Reduced Motion.
+- **اختبارات وجودة:** تقييم من 100 نقطة، عيوب حرجة توقف التسليم، وفحص HTML ثابت وأدلة اختبار المتصفح.
+- **5 مواقع Showcase:** تجارب منفصلة لكل منها هوية ومجال مختلف.
 
-## استكشف المواقع التجريبية
+## التثبيت
+
+### تثبيت المهارة الرئيسية
+
+يتطلب Node.js 22.20 أو أحدث لتشغيل أداة skills:
+
+    npx skills add Abdomen17829/human-crafted-web-design --skill human-crafted-web-design
+
+### تثبيت الاستوديو كاملًا مع الوكلاء والمهارات الفرعية
+
+بعد استنساخ المستودع أو تنزيله، شغّل الأمر من جذر المشروع:
+
+    python human-crafted-web-design/scripts/install.py --target . --platform both
+
+سيقوم السكريبت بتثبيت المهارة الرئيسية و12 مهارة فرعية داخل .agents/skills/ لـCodex و.claude/skills/ لـClaude Code، كما سيضيف 9 وكلاء لـCodex داخل .codex/agents/ و9 وكلاء لـClaude Code داخل .claude/agents/.
+
+الملفات الموجودة مسبقًا لن يتم استبدالها افتراضيًا. استخدم --force فقط لما تكون قاصد تحديث النسخ الموجودة. بعد التثبيت أعد تحميل أداة البرمجة.
+
+تقدر تثبت تعريفات منصة واحدة فقط:
+
+    python human-crafted-web-design/scripts/install.py --target . --platform codex
+    python human-crafted-web-design/scripts/install.py --target . --platform claude
+
+لا يوجد نموذج ذكاء اصطناعي مفروض؛ كل وكيل يرث إعدادات المنصة المستخدمة. والمهارة الرئيسية تظل شغالة حتى لو المنصة لا تدعم تشغيل الوكلاء، حيث تنفّذ الأدوار بالتتابع.
+
+## المهارات الـ12 المدمجة
+
+| المهارة | الوظيفة |
+|---|---|
+| product-discovery | فهم المنتج والجمهور والمهام والقيود |
+| reference-research | البحث ومراجعة المصادر والـAPIs والتراخيص |
+| art-direction | الاتجاه البصري والتكوين والخطوط والألوان |
+| ux-architecture | هيكلة الصفحات والرحلات والنماذج والحالات |
+| design-systems | Design Tokens والمكونات وقواعد التجاوب |
+| motion-animation | الأنيميشن والتفاعلات والـReduced Motion |
+| creative-development-3d | SVG وCanvas وWebGL وThree.js |
+| frontend-engineering | HTML وCSS وReact وNext.js والتنفيذ |
+| content-and-assets | الكتابة والأصول البصرية والخطوط والتراخيص |
+| accessibility-localization | WCAG وKeyboard وRTL والتعريب |
+| performance-optimization | الأداء والصور وJavaScript وCore Web Vitals |
+| browser-qa-review | اختبارات المتصفح والتجاوب والوظائف |
+
+## الوكلاء المتخصصون
+
+| الوكيل | مسؤوليته |
+|---|---|
+| Product Strategist | فهم المنتج والجمهور وأهداف المستخدم |
+| Reference Researcher | بحث المواقع والمراجع والتقنيات الحالية |
+| Art Director | ابتكار الاتجاه البصري ومراجعة جودة التصميم |
+| UX Architect | تنظيم الصفحات والرحلات والحالات |
+| Motion Designer | تصميم نظام الحركة والأنيميشن |
+| Frontend Engineer | تنفيذ الواجهة في التقنية الموجودة |
+| Creative Developer | تطوير الرسوم التفاعلية و3D |
+| Accessibility Auditor | مراجعة الوصول ولوحة المفاتيح وRTL |
+| QA Engineer | اختبار الموقع فعليًا على أحجام وأجهزة مختلفة |
+
+الوكلاء لا يعملون كلهم في كل مهمة. يتم اختيار المتخصصين المناسبين فقط، ويمكن تشغيل البحث والمراجعة بالتوازي، مع تجنب تعديل أكثر من وكيل لنفس الملفات في الوقت نفسه. ولو المنصة لا تدعم الوكلاء، يتم تنفيذ الأدوار بالتتابع بدون ادعاء تشغيل وكلاء منفصلين.
+
+## مراحل العمل
+
+1. فحص المشروع والتقنيات الحالية.
+2. فهم المنتج والمستخدم والمحتوى.
+3. البحث في 3–6 مراجع مناسبة.
+4. اقتراح اتجاهين أو ثلاثة واختيار الأنسب.
+5. تصميم UX والصفحات والحالات.
+6. بناء Design Tokens ونظام المكونات.
+7. تخطيط الأنيميشن والرسوم و3D عند الحاجة.
+8. تنفيذ الواجهة.
+9. مراجعة التصميم وإمكانية الوصول واختبارات المتصفح.
+10. تقييم الجودة وتسليم موثق.
+
+## معرض المواقع
+
+![Five project previews: FORM / 01, ARCA, STRATA, CIRCA, and KŌRA](docs/assets/showcase-preview.svg)
 
 | المشروع | المجال | ما يوضحه |
 |---|---|---|
-| [ARCA](showcase/sites/arca/) | عمارة / تحرير | الخطوط الهادئة والتكوين والمساحات |
-| [MIZAN](showcase/sites/mizan/) | متجر عربي / RTL | تجربة عربية أولًا مع الفلاتر والسلة |
-| [STRATA](showcase/sites/strata/) | SaaS / تحليلات | كثافة المعلومات والرسوم ولوحات التحكم |
-| [CIRCA](showcase/sites/circa/) | ثقافة / تجريبي | الخطوط التعبيرية واكتشاف الفعاليات |
+| [ARCA](showcase/sites/arca/) | عمارة / تحرير | الخطوط والتكوين والمساحات |
+| [MIZAN](showcase/sites/mizan/) | متجر عربي / RTL | تجربة عربية وفلاتر وسلة |
+| [STRATA](showcase/sites/strata/) | SaaS / تحليلات | البيانات والرسوم ولوحات التحكم |
+| [CIRCA](showcase/sites/circa/) | ثقافة / تجريبي | الخطوط التعبيرية والفعاليات |
 | [KŌRA](showcase/sites/kora/) | منتج / صناعي | سرد المنتج ومجسم CSS تفاعلي |
 
-شغّل المعرض محليًا باستخدام:
+لتشغيل المعرض محليًا:
 
-```bash
-python -m http.server 8000
-```
+    python -m http.server 8000
 
-ثم افتح `http://localhost:8000/showcase/`.
+ثم افتح http://localhost:8000/showcase/.
 
-## تثبيت المهارة
+## أدوات فحص الجودة
 
-انسخ مجلد `human-crafted-web-design/` بالكامل إلى مجلد المهارات الذي يستخدمه وكيل البرمجة. أمثلة:
+يتطلب Python 3.10 أو أحدث ولا يحتاج إلى مكتبات خارجية:
 
-```text
-.agents/skills/human-crafted-web-design/
-.claude/skills/human-crafted-web-design/
-```
+    python human-crafted-web-design/scripts/quality_audit.py showcase
+    python human-crafted-web-design/scripts/quality_audit.py showcase --json
+    python human-crafted-web-design/scripts/validate_skill_pack.py
 
-لا تنقل ملف `SKILL.md` وحده؛ المراجع والسكريبتات والقوالب جزء من المهارة.
+الفحص الثابت لا يغني عن اختبار المتصفح ولوحة المفاتيح وقارئات الشاشة والأداء والمراجعة البشرية.
 
-### مثال للاستخدام
+## المراجع والتوثيق
 
-> استخدم مهارة human-crafted-web-design. افحص المشروع أولًا، واكتب موجز تصميم مختصرًا، وقارن بين اتجاهين بصريين، ثم نفّذ الاتجاه المختار وشغّل تدقيق الجودة واختبارات المتصفح.
+- [نظام تنسيق الوكلاء](human-crafted-web-design/references/AGENT_ORCHESTRATION.md)
+- [منهجية البحث](human-crafted-web-design/references/REFERENCE_RESEARCH.md)
+- [التوجيه الفني](human-crafted-web-design/references/ART_DIRECTION.md)
+- [أنماط UX](human-crafted-web-design/references/UX_PATTERNS.md)
+- [أنظمة التصميم](human-crafted-web-design/references/DESIGN_SYSTEMS.md)
+- [الحركة والأنيميشن](human-crafted-web-design/references/MOTION_CRAFT.md)
+- [هندسة أنظمة الحركة](human-crafted-web-design/references/MOTION_SYSTEMS.md)
+- [الأصول البصرية والتراخيص](human-crafted-web-design/references/ASSET_PIPELINE.md)
+- [هندسة Frontend](human-crafted-web-design/references/FRONTEND_ENGINEERING.md)
+- [تقييم الجودة](human-crafted-web-design/references/QUALITY_GATE.md)
+- [كتالوج الموارد](human-crafted-web-design/references/RESOURCE_CATALOG.md)
+- [أساس البحث والمصادر](human-crafted-web-design/references/RESEARCH_BASIS.md)
 
-## تشغيل فحص الجودة
+## المبادئ
 
-يتطلب Python 3.10 أو أحدث، ولا يحتاج إلى تثبيت مكتبات خارجية:
+1. القرارات البصرية نابعة من طبيعة المنتج.
+2. نستفيد من مبادئ المراجع ولا نقلّد مواقعها أو أصولها.
+3. نكتب محتوى صادقًا قبل تجميل الواجهة.
+4. كل عنصر تفاعلي ظاهر لازم يؤدي وظيفة حقيقية.
+5. التجاوب وإمكانية الوصول والأداء جزء من التصميم.
+6. الحركة لها غرض وتحترم إعدادات تقليل الحركة.
+7. نتائج الوكلاء لازم تكون مدعومة بأدلة، والوكيل الرئيسي مسؤول عن التسليم.
+8. نوثق ما تم اختباره وما لم يتم اختباره.
 
-```bash
-python human-crafted-web-design/scripts/quality_audit.py showcase
-python human-crafted-web-design/scripts/quality_audit.py showcase --json
-```
+## المساهمة والترخيص
 
-هذا فحص ثابت سريع، ولا يغني عن اختبارات المتصفح ولوحة المفاتيح وقارئات الشاشة والأداء.
-
-## مبادئ المشروع
-
-1. اجعل القرارات البصرية خاصة بالمنتج.
-2. استعِر مبادئ المراجع لا مظهرها السطحي.
-3. قدّم محتوى مفيدًا على الزخارف الفارغة.
-4. كل عنصر تفاعلي ظاهر يجب أن يؤدي وظيفة مفهومة.
-5. إمكانية الوصول والتجاوب والأداء أجزاء من التصميم.
-6. وثّق ما اختبرته وما لم تختبره.
-
-## المساهمة والمصادر
-
-المساهمات مرحب بها. اقرأ [دليل المساهمة](CONTRIBUTING.md) قبل فتح Pull Request.
-
-تجد المصادر والمراجع في:
-- `human-crafted-web-design/references/RESEARCH_BASIS.md`
-- `human-crafted-web-design/references/RESOURCE_CATALOG.md`
-
-المشروع يجمع ممارسات عامة من مصادر عامة، ولا ينسخ ملفات مهارات أطراف أخرى ولا يدّعي الارتباط بمؤلفيها.
-
-## الترخيص
-
-MIT — راجع [LICENSE](LICENSE).
-
-لو وجدت المشروع مفيدًا، ادعمه بنجمة ⭐ وشاركه مع المطورين الذين قد يستفيدون منه.
+المساهمات مرحب بها. راجع [CONTRIBUTING.md](CONTRIBUTING.md). الترخيص MIT — راجع [LICENSE](LICENSE).
 
 ---
 
-صُنع بواسطة [Abdo](https://github.com/Abdomen17829).
+تم التطوير بواسطة [Abdo](https://github.com/Abdomen17829).
