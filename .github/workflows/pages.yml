@@ -1,9 +1,10 @@
-name: Deploy showcase to GitHub Pages
+name: Deploy official website to GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
+      - "website/**"
       - "showcase/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
@@ -23,14 +24,19 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Upload showcase
+
+      - name: Include the original showcase
+        run: cp -R showcase website/showcase
+
+      - name: Upload official website
         uses: actions/upload-pages-artifact@v3
         with:
-          path: showcase
+          path: website
 
   deploy:
     environment:
