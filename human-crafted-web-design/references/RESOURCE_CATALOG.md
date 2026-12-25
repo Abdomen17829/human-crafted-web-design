@@ -215,14 +215,6 @@ A categorized discovery index for agents. This is not a mandate to use every lib
 - Do not load a library just because it is listed here.
 - For commercial use, record the asset/source URL and license in the project's credits.
 
-## Agent authoring and orchestration
-
-- [Agent Skills specification](https://agentskills.io/specification) — open format for SKILL.md packages.
-- [Codex custom subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) — project-scoped TOML agent profiles.
-- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) — specialist Markdown agent profiles.
-- [Claude Code skills](https://code.claude.com/docs/en/skills) — reusable skill authoring and invocation.
-
-Use native profiles only when the host supports them. Otherwise follow the portable agent contracts in AGENT_ORCHESTRATION.md.
 
 ## Agent authoring and orchestration
 
@@ -232,4 +224,15 @@ Use native profiles only when the host supports them. Otherwise follow the porta
 - [Claude Code skills](https://code.claude.com/docs/en/skills) — reusable skill authoring and invocation.
 - [OpenCode Agents](https://opencode.ai/docs/agents) — native Markdown subagents and permission rules.
 - [OpenCode Skills](https://opencode.ai/docs/skills) — native skill discovery and project/global locations.
+
+
+## Frameworks and current platform updates (snapshot: 2026-12-25)
+
+- [React 19.3 release](https://react.dev/blog/2026/09/09/react-19-3) — stable View Transitions and Fragment Refs.
+- [Next.js App Router](https://nextjs.org/docs/app) — current official App Router documentation surfaced version 16.5.3.
+- [Vite 8 release](https://vite.dev/blog/announcing-vite8.html) — Rolldown unified Rust-based bundler.
+- [Astro 6 release](https://astro.build/blog/astro-6/) — Fonts API, CSP API, Live Content Collections and Vite Environment API.
+- [Tailwind CSS compatibility](https://tailwindcss.com/docs/compatibility) — current docs surfaced v4.3 and modern browser requirements.
+- [Three.js WebGPURenderer](https://threejs.org/manual/pages/webgpurenderer) — WebGPU-first renderer with WebGL 2 fallback.
+- [MDN View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) — native browser transitions.
 
