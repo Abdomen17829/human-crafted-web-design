@@ -32,6 +32,8 @@ Requires Node.js 22.20 or later for the skills CLI.
 
     npx skills add Abdomen17829/human-crafted-web-design --skill human-crafted-web-design
 
+After the skills CLI installs the main skill, run the bundled installer from the installed directory to export all 12 sibling skills and native profiles. For Codex use: python .agents/skills/human-crafted-web-design/scripts/install.py --target . --platform codex. For Claude Code use: python .claude/skills/human-crafted-web-design/scripts/install.py --target . --platform claude.
+
 ### Install the full studio pack and native agents
 
 Clone or download this repository, then run from its root:
@@ -131,6 +133,7 @@ The static audit is a fast source check—not a replacement for browser, keyboar
 - [Design systems](human-crafted-web-design/references/DESIGN_SYSTEMS.md)
 - [Motion craft](human-crafted-web-design/references/MOTION_CRAFT.md)
 - [Motion systems](human-crafted-web-design/references/MOTION_SYSTEMS.md)
+- [Motion recipes](human-crafted-web-design/references/MOTION_RECIPES.md)
 - [Asset pipeline and provenance](human-crafted-web-design/references/ASSET_PIPELINE.md)
 - [Frontend engineering](human-crafted-web-design/references/FRONTEND_ENGINEERING.md)
 - [Quality gate](human-crafted-web-design/references/QUALITY_GATE.md)
