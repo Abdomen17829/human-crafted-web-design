@@ -1,6 +1,7 @@
 # Human-Crafted Web Design
 
 **استوديو تصميم وهندسة واجهات يعمل بنظام وكلاء ذكاء اصطناعي متخصصين.**  
+[الموقع الرسمي](https://abdomen17829.github.io/human-crafted-web-design/) · [مستودع GitHub](https://github.com/Abdomen17829/human-crafted-web-design)  
 استراتيجية المنتج · التوجيه الفني · UX · أنظمة التصميم · الأنيميشن · 3D · Frontend · إمكانية الوصول · الاختبارات
 
 [![Quality audit](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml/badge.svg)](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml)
@@ -9,7 +10,7 @@
 
 > صمّم برؤية واضحة. خلّي المتخصصين ينفّذوا. وسلّم نتيجة عليها دليل.
 
-**Human-Crafted Web Design 3.0** لم تعد مجرد Prompt واحد؛ أصبحت نظامًا منسقًا لوكلاء التصميم والهندسة، يحوّل فكرة المنتج إلى بحث ومراجع، واتجاه بصري مميز، وتجربة استخدام، ونظام تصميم، وأنيميشن هادف، وتنفيذ Frontend، واختبارات حقيقية.
+**Human-Crafted Web Design 3.1** لم تعد مجرد Prompt واحد؛ أصبحت نظامًا منسقًا لوكلاء التصميم والهندسة، يحوّل فكرة المنتج إلى بحث ومراجع، واتجاه بصري مميز، وتجربة استخدام، ونظام تصميم، وأنيميشن هادف، وتنفيذ Frontend، واختبارات حقيقية.
 
 المشروع لا يحاول إخفاء استخدام الذكاء الاصطناعي أو خداع كواشفه. هو يعالج الأسباب اللي بتطلع مواقع نمطية: ضعف فهم المنتج، الاعتماد على القوالب الافتراضية، تكرار التكوينات، المحتوى الوهمي، الحركة الزخرفية، العناصر غير المتاحة، وعدم اختبار الموقع.
 
@@ -141,7 +142,12 @@
 - [هندسة Frontend](human-crafted-web-design/references/FRONTEND_ENGINEERING.md)
 - [تقييم الجودة](human-crafted-web-design/references/QUALITY_GATE.md)
 - [كتالوج الموارد](human-crafted-web-design/references/RESOURCE_CATALOG.md)
+- [خريطة التقنيات الحديثة](human-crafted-web-design/references/TECHNOLOGY_RADAR.md)
 - [أساس البحث والمصادر](human-crafted-web-design/references/RESEARCH_BASIS.md)
+
+## الموقع الرسمي
+
+الموقع العام منشور من مجلد website/، ويضم الصفحة الرئيسية بالإنجليزية والعربية، ودليل الوكلاء، ومكتبة المهارات، ومكتبة مراجع قابلة للبحث، ودليل التثبيت، مع الحفاظ على معرض المواقع القديم تحت /showcase/. التفاصيل في [توثيق الموقع](docs/WEBSITE.md).
 
 ## المبادئ
 
