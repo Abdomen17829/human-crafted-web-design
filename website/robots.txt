@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdomen17829.github.io/human-crafted-web-design/sitemap.xml
