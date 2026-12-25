@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.1.0 — 2026-12-25
+
+### Added
+- Official bilingual English/Arabic studio website with dedicated pages for agents, embedded skills, references, and installation.
+- Searchable, date-stamped technical reference library and a curated technology radar covering React 19.3, Next.js App Router docs, Vite 8, Astro 6, Tailwind CSS v4, Motion, GSAP, and Three.js WebGPU.
+- Branded 404 page, robots.txt, sitemap.xml, favicon, and social preview artwork.
+- GitHub Pages now publishes the official website and retains the original demos under /showcase/.
+- Website quality audit added to CI.
+
+### Updated
+- Skill metadata and release version to 3.1.0; added the current technology radar to the supporting references.
+- Repository and Arabic README now link to the official site and current reference material.
+
+
 ## 3.0.0 — 2026-12-25
 
 ### Added
