@@ -9,6 +9,7 @@ from pathlib import Path
 SOURCE_ROOT = Path(__file__).resolve().parents[1]
 EMBEDDED_SKILLS = SOURCE_ROOT / "skills"
 AGENT_ROOT = SOURCE_ROOT / "agents"
+PLATFORMS = ("codex", "claude", "opencode")
 
 
 def copy_tree(source: Path, destination: Path, force: bool, counters: dict[str, int]) -> None:
@@ -17,8 +18,7 @@ def copy_tree(source: Path, destination: Path, force: bool, counters: dict[str, 
     for item in source.rglob("*"):
         if not item.is_file():
             continue
-        relative = item.relative_to(source)
-        target = destination / relative
+        target = destination / item.relative_to(source)
         target.parent.mkdir(parents=True, exist_ok=True)
         # Running the installer from an already-installed skill can make source
         # and destination identical. Never attempt to overwrite a file with itself.
@@ -33,10 +33,31 @@ def copy_tree(source: Path, destination: Path, force: bool, counters: dict[str, 
         counters["updated" if existed else "created"] += 1
 
 
+def selected_platforms(value: str) -> tuple[str, ...]:
+    if value == "both":
+        return ("codex", "claude")
+    if value == "all":
+        return PLATFORMS
+    return (value,)
+
+
+def paths_for(target: Path, platform: str) -> tuple[Path, Path]:
+    if platform == "codex":
+        return target / ".agents" / "skills", target / ".codex" / "agents"
+    if platform == "claude":
+        return target / ".claude" / "skills", target / ".claude" / "agents"
+    return target / ".opencode" / "skills", target / ".opencode" / "agents"
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--target", default=".", help="Project root to install into (default: current directory)")
-    parser.add_argument("--platform", choices=("codex", "claude", "both"), default="both")
+    parser.add_argument(
+        "--platform",
+        choices=("codex", "claude", "opencode", "both", "all"),
+        default="all",
+        help="Target platform(s): both=Codex+Claude; all=Codex+Claude+OpenCode (default: all)",
+    )
     parser.add_argument("--force", action="store_true", help="Replace existing files; default behavior preserves them")
     args = parser.parse_args()
 
@@ -44,18 +65,12 @@ def main() -> int:
     if not target.exists() or not target.is_dir():
         parser.error(f"Target directory does not exist or is not a directory: {target}")
 
-    platforms = ("codex", "claude") if args.platform == "both" else (args.platform,)
+    platforms = selected_platforms(args.platform)
     counters = {"created": 0, "updated": 0, "skipped": 0}
 
     for platform in platforms:
-        if platform == "codex":
-            skill_home = target / ".agents" / "skills"
-            agent_home = target / ".codex" / "agents"
-            agent_source = AGENT_ROOT / "codex"
-        else:
-            skill_home = target / ".claude" / "skills"
-            agent_home = target / ".claude" / "agents"
-            agent_source = AGENT_ROOT / "claude"
+        skill_home, agent_home = paths_for(target, platform)
+        agent_source = AGENT_ROOT / platform
 
         # Install the complete primary skill bundle.
         copy_tree(SOURCE_ROOT, skill_home / "human-crafted-web-design", args.force, counters)
@@ -71,7 +86,7 @@ def main() -> int:
     print(f"Target: {target}")
     print(f"Platform(s): {', '.join(platforms)}")
     print(f"Created: {counters['created']} | Updated: {counters['updated']} | Preserved existing: {counters['skipped']}")
-    print("Restart/reload the coding agent so it discovers the installed skills and subagents.")
+    print("Reload your coding agent so it discovers the installed skills and subagents.")
     return 0
 
 
