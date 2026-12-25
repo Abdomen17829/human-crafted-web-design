@@ -214,3 +214,12 @@ A categorized discovery index for agents. This is not a mandate to use every lib
 - Prefer official docs over blog snippets for implementation.
 - Do not load a library just because it is listed here.
 - For commercial use, record the asset/source URL and license in the project's credits.
+
+## Agent authoring and orchestration
+
+- [Agent Skills specification](https://agentskills.io/specification) — open format for SKILL.md packages.
+- [Codex custom subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) — project-scoped TOML agent profiles.
+- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) — specialist Markdown agent profiles.
+- [Claude Code skills](https://code.claude.com/docs/en/skills) — reusable skill authoring and invocation.
+
+Use native profiles only when the host supports them. Otherwise follow the portable agent contracts in AGENT_ORCHESTRATION.md.
