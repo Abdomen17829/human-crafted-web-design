@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><radialGradient id="g" cx="80%" cy="10%" r="90%"><stop stop-color="#29351e"/><stop offset="1" stop-color="#10120f"/></radialGradient><pattern id="p" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1200" height="630" fill="url(#g)"/><rect width="1200" height="630" fill="url(#p)"/>
+<circle cx="965" cy="310" r="180" fill="none" stroke="#c9f36b" stroke-opacity=".24"/><circle cx="965" cy="310" r="130" fill="none" stroke="#c9f36b" stroke-opacity=".32" stroke-dasharray="5 8"/><circle cx="965" cy="310" r="75" fill="#222d1a" stroke="#c9f36b"/>
+<g fill="#1b2316" stroke="#596b42"><rect x="840" y="100" width="94" height="44"/><rect x="1050" y="170" width="94" height="44"/><rect x="805" y="385" width="94" height="44"/><rect x="1034" y="448" width="94" height="44"/><rect x="920" y="45" width="94" height="44"/></g>
+<g fill="#c9f36b" font-family="monospace" font-size="12" text-anchor="middle"><text x="887" y="127">STRATEGY</text><text x="1097" y="197">RESEARCH</text><text x="852" y="412">ART DIRECTION</text><text x="1081" y="475">FRONTEND</text><text x="967" y="72">MOTION</text></g>
+<g stroke="#c9f36b" stroke-opacity=".5" fill="none" stroke-dasharray="4 7"><path d="M887 144L930 258M1097 214L1000 260M852 385L930 360M1081 448L1000 360M967 89V235"/></g>
+<circle cx="965" cy="310" r="8" fill="#c9f36b"/>
+<text x="78" y="125" fill="#c9f36b" font-family="monospace" font-size="16" letter-spacing="4">AGENTIC DESIGN / ENGINEERING STUDIO — V3.1</text>
+<text x="72" y="265" fill="#f0efe6" font-family="Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-4">Human-Crafted</text>
+<text x="72" y="355" fill="#c9f36b" font-family="Georgia,serif" font-size="84" font-style="italic">Web Design.</text>
+<text x="78" y="425" fill="#a8ada0" font-family="Arial,sans-serif" font-size="23">One creative director. Nine specialist agents. Twelve skills.</text>
+<text x="78" y="550" fill="#f49a6b" font-family="monospace" font-size="14" letter-spacing="3">CODEX  /  CLAUDE CODE  /  OPENCODE</text>
+<text x="78" y="585" fill="#788071" font-family="monospace" font-size="11" letter-spacing="2">OPEN SOURCE / MIT / BUILT WITH INTENT. TESTED WITH CARE.</text>
+</svg>
