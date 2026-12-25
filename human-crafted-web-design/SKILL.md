@@ -20,7 +20,7 @@ This skill is not a style preset, a code generator, or an attempt to disguise AI
 Owns user intent, scope, project constraints, agent delegation, integration decisions, quality gates, conflict resolution, and final handoff. The lead does not delegate accountability.
 
 ### Specialist roster
-Use the narrowest suitable agents. The full role definitions live in `agents/codex/` and `agents/claude/`; portable briefs live in `references/AGENT_ORCHESTRATION.md`.
+Use the narrowest suitable agents. The full role definitions live in `agents/codex/`, `agents/claude/`, and `agents/opencode/`; portable briefs live in `references/AGENT_ORCHESTRATION.md`. 
 
 | Specialist | Owns | Typical output |
 |---|---|---|
@@ -155,4 +155,4 @@ Install the complete pack, embedded skills, and native specialist agents:
 python human-crafted-web-design/scripts/install.py --target . --platform both
 ```
 
-The installer preserves existing files by default. Use `--force` only when intentionally replacing installed copies. The native profiles target Codex (`.codex/agents/*.toml`) and Claude Code (`.claude/agents/*.md`); other compatible clients can use the portable role briefs and main orchestrator.
+The installer preserves existing files by default. Use `--force` only when intentionally replacing installed copies. The native profiles target Codex (`.codex/agents/*.toml`), Claude Code (`.claude/agents/*.md`), and OpenCode (`.opencode/agents/*.md`). Use `--platform all` to install all three native formats; `both` remains Codex + Claude Code. Other compatible clients can use the portable role briefs and main orchestrator.
