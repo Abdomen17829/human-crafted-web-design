@@ -15,18 +15,18 @@ Thanks for helping improve Human-Crafted Web Design.
 2. Preserve the modular skill structure; do not collapse references into one oversized prompt.
 3. Update the main orchestrator whenever a new skill, reference, agent, script, or template changes the workflow.
 4. When adding an embedded skill, use a dedicated folder with its own valid SKILL.md frontmatter (name and description).
-5. When adding or renaming a specialist, keep Codex TOML and Claude Code Markdown profiles aligned. Update the portable contract in references/AGENT_ORCHESTRATION.md.
+5. When adding or renaming a specialist, keep Codex TOML, Claude Code Markdown, and OpenCode Markdown profiles aligned. Update the portable contract in references/AGENT_ORCHESTRATION.md.
 6. Verify any framework/API behavior from official current docs. Record date and source.
 7. Run the pack validator and showcase audit:
 
        python human-crafted-web-design/scripts/validate_skill_pack.py
        python human-crafted-web-design/scripts/quality_audit.py showcase
 
-8. Smoke-test both installation targets:
+8. Smoke-test all native installation targets:
 
-       python human-crafted-web-design/scripts/install.py --target /tmp/hcd-install-test --platform both
+       python human-crafted-web-design/scripts/install.py --target /tmp/hcd-install-test --platform all
 
-   Confirm the main skill, embedded sibling skills, Codex agents, and Claude Code agents are present in the target.
+   Confirm the main skill, embedded sibling skills, Codex agents, Claude Code agents, and OpenCode agents are present in the target.
 9. For showcase changes, test desktop and mobile, keyboard behavior, all visible controls, and reduced motion.
 10. Update the QA report honestly. Do not claim tests that were not run.
 
