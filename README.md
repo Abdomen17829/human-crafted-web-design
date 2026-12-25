@@ -1,6 +1,7 @@
 # Human-Crafted Web Design
 
 **An agentic design and frontend studio for AI coding agents.**  
+[Official website](https://abdomen17829.github.io/human-crafted-web-design/) · [GitHub repository](https://github.com/Abdomen17829/human-crafted-web-design)  
 Product strategy · Art direction · UX architecture · Design systems · Motion · 3D · Frontend · Accessibility · QA
 
 [![Quality audit](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml/badge.svg)](https://github.com/Abdomen17829/human-crafted-web-design/actions/workflows/quality.yml)
@@ -9,17 +10,18 @@ Product strategy · Art direction · UX architecture · Design systems · Motion
 
 > Design with a point of view. Build with specialists. Ship with proof.
 
-Human-Crafted Web Design is no longer a single prompt. It is an **agent-orchestrated design and engineering system** that turns a product brief into researched art direction, usable UX, a coherent design system, purposeful motion, real frontend implementation, and evidence-based QA.
+Human-Crafted Web Design 3.1 is no longer a single prompt. It is an **agent-orchestrated design and engineering system** that turns a product brief into researched art direction, usable UX, a coherent design system, purposeful motion, real frontend implementation, and evidence-based QA.
 
 It does not disguise AI authorship or game AI detectors. It addresses the causes of generic interfaces: weak product understanding, unexamined defaults, repetitive composition, placeholder content, decorative animation, inaccessible controls, and untested behavior.
 
-## What makes v3 different?
+## What makes v3.1 different?
 
 - **Creative Technical Director:** a lead orchestrator that plans the workflow, delegates bounded work, resolves conflicts, integrates output, and owns the final quality gate.
 - **9 specialist agents:** Product Strategist, Reference Researcher, Art Director, UX Architect, Motion Designer, Frontend Engineer, Creative Developer, Accessibility Auditor, and QA Engineer.
 - **12 embedded skills:** task-specific workflows that can be loaded independently instead of stuffing every instruction into one giant prompt.
 - **Native agent profiles:** Codex custom agents (TOML), Claude Code subagents (Markdown), and native OpenCode subagents/skills, with portable role briefs for other compatible clients.
 - **Research and reference system:** source evaluation, current official documentation checks, design systems, frontend patterns, motion libraries, and asset provenance.
+- **Official studio website:** bilingual English/Arabic landing page, searchable reference library, agent directory, skill catalog, installation guide, project showcase, sitemap and social preview.
 - **Motion and creative development:** CSS/Web Animations, Motion, GSAP, Lottie/Rive, SVG, Three.js and React Three Fiber selection guidance—with reduced-motion and fallback requirements.
 - **Quality and evidence:** a weighted 100-point quality gate, hard-stop defects, a dependency-free static HTML audit, and a browser QA protocol.
 - **Five showcase projects:** independent concepts with different product contexts and visual languages.
@@ -141,6 +143,7 @@ The static audit is a fast source check—not a replacement for browser, keyboar
 - [Frontend engineering](human-crafted-web-design/references/FRONTEND_ENGINEERING.md)
 - [Quality gate](human-crafted-web-design/references/QUALITY_GATE.md)
 - [Resource catalog](human-crafted-web-design/references/RESOURCE_CATALOG.md)
+- [Technology radar](human-crafted-web-design/references/TECHNOLOGY_RADAR.md)
 - [Research basis](human-crafted-web-design/references/RESEARCH_BASIS.md)
 
 ## Principles
@@ -153,6 +156,10 @@ The static audit is a fast source check—not a replacement for browser, keyboar
 6. Motion must communicate something and respect reduced-motion preferences.
 7. Keep specialist outputs evidence-backed and the lead accountable.
 8. State what was tested—and what was not.
+
+## Official website
+
+The public website is published from the website/ directory. It includes the studio overview, specialist agent directory, twelve-skill catalog, dated technology/reference library, installation guide, Arabic homepage and the original demos under /showcase/. See [website documentation](docs/WEBSITE.md).
 
 ## Contributing
 
