@@ -77,3 +77,10 @@ These projects were used as public inspiration for workflow structure and topic 
 - [Three.js AnimationMixer](https://threejs.org/docs/pages/AnimationMixer.html): playback and control of object animations.
 
 These sources document capability and implementation behavior; they do not imply every dependency should be added to a project. Verify current versions, license, browser support, and performance before adoption.
+
+## OpenCode agent and skill integration (checked 25 December 2026)
+
+- [OpenCode Agents](https://opencode.ai/docs/agents): native Markdown subagents in `.opencode/agents/`, frontmatter metadata, child-session behavior, permissions, and model inheritance.
+- [OpenCode Skills](https://opencode.ai/docs/skills): discoverable `SKILL.md` directories, native project/global discovery paths, skill IDs, permission controls, and supporting-file loading.
+
+The OpenCode profiles in this repository use its documented Markdown frontmatter and `mode: subagent`. They deliberately omit a model field so the active parent session model is inherited. Read-only specialist profiles deny edit actions; QA retains the ability to run permitted tests while remaining unable to edit files.
