@@ -58,3 +58,22 @@ Every specialist returns:
 ## Fallback behavior
 
 If the client cannot spawn agents, the lead should execute the same roles sequentially and preserve role-specific artifacts. Never imply that multiple agents ran. Agent profiles are optional accelerators, not runtime dependencies.
+
+
+## Native client profiles
+
+Keep the role contracts consistent across supported clients:
+- Codex: `agents/codex/*.toml`, installed to `.codex/agents/`.
+- Claude Code: `agents/claude/*.md`, installed to `.claude/agents/`.
+- OpenCode: `agents/opencode/*.md`, installed to `.opencode/agents/`; every specialist is explicitly `mode: subagent`.
+
+The OpenCode Markdown format uses documented frontmatter (`name`, `description`, `mode`, and optional `permissions`). Do not hard-code a model unless the user explicitly requests it; omitting the model lets the subagent inherit the parent session's model. Keep read-only research/review roles from editing files. For client-specific behavior, verify the official current documentation rather than assuming formats are interchangeable.
+
+The installer options are:
+- `--platform codex`
+- `--platform claude`
+- `--platform opencode`
+- `--platform both` (Codex + Claude Code)
+- `--platform all` (all three; default)
+
+Clients without native subagent support use the role contracts sequentially under the lead agent.
