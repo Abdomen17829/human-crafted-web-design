@@ -57,3 +57,23 @@ These projects were used as public inspiration for workflow structure and topic 
 - Search engine rankings and online directories are not quality certifications.
 - Tool pricing, availability, APIs, and licenses can change. Verify at the point of use.
 - Automated static audits and browser checks cannot fully replace human usability and accessibility review.
+
+## Agent orchestration standards (checked 25 December 2026)
+
+- [Agent Skills specification](https://agentskills.io/specification): interoperable skill folders with required YAML frontmatter and optional scripts, references, and assets.
+- [Agent Skills reference implementation and documentation](https://github.com/agentskills/agentskills): public standard and examples.
+- [Codex customization overview](https://learn.chatgpt.com/docs/customization/overview): how project guidance, skills, MCP and subagents complement each other.
+- [Codex custom subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents): project-scoped TOML profiles, role requirements and delegation guidance.
+- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents): isolated specialist contexts, profile metadata, tool inheritance and invocation behavior.
+- [Claude Code skills](https://code.claude.com/docs/en/skills): skill metadata, reusable instructions, and invocation behavior.
+
+## Motion implementation sources (checked 25 December 2026)
+
+- [Motion accessibility](https://motion.dev/docs/react-accessibility): reduced-motion policies for React motion components.
+- [Motion useReducedMotion](https://motion.dev/docs/react-use-reduced-motion): adapting or disabling motion based on user preference.
+- [GSAP matchMedia](https://gsap.com/docs/v3/GSAP/gsap.matchMedia/): responsive animation setup and automatic reversion when a media query stops matching.
+- [GSAP context](https://gsap.com/docs/v3/GSAP/gsap.context/): scoped animations and cleanup/reversion.
+- [GSAP ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/): scroll-based sequencing and interaction.
+- [Three.js AnimationMixer](https://threejs.org/docs/pages/AnimationMixer.html): playback and control of object animations.
+
+These sources document capability and implementation behavior; they do not imply every dependency should be added to a project. Verify current versions, license, browser support, and performance before adoption.
