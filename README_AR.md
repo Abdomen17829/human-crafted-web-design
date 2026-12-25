@@ -32,6 +32,8 @@
 
     npx skills add Abdomen17829/human-crafted-web-design --skill human-crafted-web-design
 
+بعد تثبيت المهارة الرئيسية بأداة skills، شغّل سكريبت التثبيت من مكانها لتصدير المهارات الـ12 وتعريفات الوكلاء. لـCodex: python .agents/skills/human-crafted-web-design/scripts/install.py --target . --platform codex. لـClaude Code: python .claude/skills/human-crafted-web-design/scripts/install.py --target . --platform claude.
+
 ### تثبيت الاستوديو كاملًا مع الوكلاء والمهارات الفرعية
 
 بعد استنساخ المستودع أو تنزيله، شغّل الأمر من جذر المشروع:
