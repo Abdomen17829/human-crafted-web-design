@@ -32,7 +32,7 @@ Requires Node.js 22.20 or later for the skills CLI.
 
     npx skills add Abdomen17829/human-crafted-web-design --skill human-crafted-web-design
 
-After the skills CLI installs the main skill, run the bundled installer from the installed directory to export all 12 sibling skills and native profiles. For Codex use: python .agents/skills/human-crafted-web-design/scripts/install.py --target . --platform codex. For Claude Code use: python .claude/skills/human-crafted-web-design/scripts/install.py --target . --platform claude.
+After the skills CLI installs the main skill, run the bundled installer from the installed directory to export all 12 sibling skills and native profiles. For Codex: python .agents/skills/human-crafted-web-design/scripts/install.py --target . --platform codex. For Claude Code: python .claude/skills/human-crafted-web-design/scripts/install.py --target . --platform claude. For OpenCode: python .opencode/skills/human-crafted-web-design/scripts/install.py --target . --platform opencode.
 
 ### Install the full studio pack and native agents
 
