@@ -84,3 +84,15 @@ These sources document capability and implementation behavior; they do not imply
 - [OpenCode Skills](https://opencode.ai/docs/skills): discoverable `SKILL.md` directories, native project/global discovery paths, skill IDs, permission controls, and supporting-file loading.
 
 The OpenCode profiles in this repository use its documented Markdown frontmatter and `mode: subagent`. They deliberately omit a model field so the active parent session model is inherited. Read-only specialist profiles deny edit actions; QA retains the ability to run permitted tests while remaining unable to edit files.
+
+## Current web platform and framework snapshot (checked 25 December 2026)
+
+- [React 19.3 release](https://react.dev/blog/2026/09/09/react-19-3) — View Transitions and Fragment Refs became stable.
+- [Next.js App Router](https://nextjs.org/docs/app) — official docs surfaced App Router v16.5.3; includes Server Components, Suspense and Server Functions.
+- [Vite 8 announcement](https://vite.dev/blog/announcing-vite8.html) — stable Vite 8 adopts Rolldown as a unified Rust-based bundler.
+- [Astro 6 announcement](https://astro.build/blog/astro-6/) — Fonts API, CSP API and Live Content Collections; some Rust compiler and rendering features remain experimental.
+- [Tailwind CSS compatibility](https://tailwindcss.com/docs/compatibility) — docs surfaced v4.3; core v4 browser floor is Chrome 111, Safari 16.4 and Firefox 128.
+- [Three.js WebGPURenderer](https://threejs.org/manual/pages/webgpurenderer) — WebGPU renderer with a WebGL 2 fallback.
+- [MDN View Transitions API](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API) — native API reference.
+
+For full descriptions, adoption caveats and official links, see `TECHNOLOGY_RADAR.md`. Current versions are date-stamped snapshots and must be checked again before project adoption.
