@@ -21,5 +21,8 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Validate skill and agent pack
+        run: python human-crafted-web-design/scripts/validate_skill_pack.py
+
       - name: Audit showcase
         run: python human-crafted-web-design/scripts/quality_audit.py showcase --json
