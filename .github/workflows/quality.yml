@@ -38,5 +38,11 @@ jobs:
           test -f "$target/.opencode/skills/motion-animation/SKILL.md"
           test -f "$target/.opencode/agents/motion-designer.md"
 
+      - name: Assemble official website preview
+        run: cp -R showcase website/showcase
+
       - name: Audit showcase
         run: python human-crafted-web-design/scripts/quality_audit.py showcase --json
+
+      - name: Audit official website
+        run: python human-crafted-web-design/scripts/quality_audit.py website --json
