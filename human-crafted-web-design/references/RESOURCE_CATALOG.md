@@ -223,3 +223,13 @@ A categorized discovery index for agents. This is not a mandate to use every lib
 - [Claude Code skills](https://code.claude.com/docs/en/skills) — reusable skill authoring and invocation.
 
 Use native profiles only when the host supports them. Otherwise follow the portable agent contracts in AGENT_ORCHESTRATION.md.
+
+## Agent authoring and orchestration
+
+- [Agent Skills specification](https://agentskills.io/specification) — open format for reusable skill folders.
+- [Codex custom subagents](https://learn.chatgpt.com/docs/agent-configuration/subagents) — project-scoped TOML agent profiles.
+- [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) — specialist Markdown agent profiles.
+- [Claude Code skills](https://code.claude.com/docs/en/skills) — reusable skill authoring and invocation.
+- [OpenCode Agents](https://opencode.ai/docs/agents) — native Markdown subagents and permission rules.
+- [OpenCode Skills](https://opencode.ai/docs/skills) — native skill discovery and project/global locations.
+
