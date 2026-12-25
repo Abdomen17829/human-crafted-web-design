@@ -18,7 +18,7 @@
 - **Creative Technical Director:** وكيل رئيسي يخطط الشغل ويوزع المهام ويراجع النتائج ويتحمل مسؤولية التسليم.
 - **9 وكلاء متخصصين:** استراتيجية المنتج، البحث، التوجيه الفني، UX، الأنيميشن، هندسة الواجهة، التطوير الإبداعي و3D، إمكانية الوصول، وضمان الجودة.
 - **12 مهارة مدمجة:** كل مهارة متخصصة في مرحلة ويمكن تحميلها منفصلة بدل ما نحشر كل التعليمات في ملف ضخم.
-- **تعريفات أصلية للوكلاء:** ملفات Codex بصيغة TOML وClaude Code بصيغة Markdown، مع طريقة عمل بديلة للمنصات التي لا تدعم Subagents.
+- **تعريفات أصلية للوكلاء:** ملفات Codex بصيغة TOML وClaude Code وOpenCode بصيغة Markdown، مع طريقة عمل بديلة للمنصات التي لا تدعم Subagents.
 - **مراجع بحثية وتقنية:** أنظمة تصميم، Frontend، أنيميشن، Three.js، وإدارة مصادر الصور والأصول والتراخيص.
 - **نظام Motion متكامل:** اختيار التقنية المناسبة، الأنيميشن، التفاعلات، تنظيف الموارد، ودعم Reduced Motion.
 - **اختبارات وجودة:** تقييم من 100 نقطة، عيوب حرجة توقف التسليم، وفحص HTML ثابت وأدلة اختبار المتصفح.
@@ -38,9 +38,9 @@
 
 بعد استنساخ المستودع أو تنزيله، شغّل الأمر من جذر المشروع:
 
-    python human-crafted-web-design/scripts/install.py --target . --platform both
+    python human-crafted-web-design/scripts/install.py --target . --platform all
 
-سيقوم السكريبت بتثبيت المهارة الرئيسية و12 مهارة فرعية داخل .agents/skills/ لـCodex و.claude/skills/ لـClaude Code، كما سيضيف 9 وكلاء لـCodex داخل .codex/agents/ و9 وكلاء لـClaude Code داخل .claude/agents/.
+سيثبت المهارة الرئيسية والـ12 مهارة الفرعية داخل .agents/skills/ لـCodex و.claude/skills/ لـClaude Code و.opencode/skills/ لـOpenCode. كما سيضيف 9 وكلاء أصليين لكل منصة داخل .codex/agents/ و.claude/agents/ و.opencode/agents/.
 
 الملفات الموجودة مسبقًا لن يتم استبدالها افتراضيًا. استخدم --force فقط لما تكون قاصد تحديث النسخ الموجودة. بعد التثبيت أعد تحميل أداة البرمجة.
 
@@ -48,6 +48,9 @@
 
     python human-crafted-web-design/scripts/install.py --target . --platform codex
     python human-crafted-web-design/scripts/install.py --target . --platform claude
+    python human-crafted-web-design/scripts/install.py --target . --platform opencode
+
+استخدم `--platform both` لتثبيت Codex وClaude Code فقط، أو `--platform all` للمنصات الثلاث. OpenCode يقرأ الوكلاء من `.opencode/agents/` والمهارات من `.opencode/skills/`. لم نفرض موديلًا؛ وكلاء OpenCode يرثون موديل الجلسة. راجع [توثيق OpenCode Agents](https://opencode.ai/docs/agents) و[Skills](https://opencode.ai/docs/skills).
 
 لا يوجد نموذج ذكاء اصطناعي مفروض؛ كل وكيل يرث إعدادات المنصة المستخدمة. والمهارة الرئيسية تظل شغالة حتى لو المنصة لا تدعم تشغيل الوكلاء، حيث تنفّذ الأدوار بالتتابع.
 
