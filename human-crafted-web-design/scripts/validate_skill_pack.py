@@ -92,7 +92,7 @@ def main() -> int:
         valid = len(values) == 3
         check(valid, f"Codex profile fields: {path.name}", errors)
         if valid:
-            codex_names.append(re.search(r'^name\s*=\s*"([^"]+)"', text, re.MULTILINE).group(1))
+            codex_names.append(re.search(r'^name\s*=\s*"([^"]+)"', text, re.MULTILINE).group(1).replace("_", "-"))
         try:
             import tomllib  # Python 3.11+
             tomllib.loads(text)
