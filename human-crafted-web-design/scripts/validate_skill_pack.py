@@ -24,6 +24,7 @@ REQUIRED_REFERENCES = (
     "QUALITY_GATE.md",
     "RESOURCE_CATALOG.md",
     "RESEARCH_BASIS.md",
+    "TECHNOLOGY_RADAR.md",
 )
 
 
@@ -60,7 +61,7 @@ def main() -> int:
     try:
         main_meta = frontmatter(main_skill)
         check(main_meta["name"] == "human-crafted-web-design", "main skill frontmatter", errors)
-        check("3.0.0" in main_skill.read_text(encoding="utf-8"), "main skill version is 3.0.0", errors)
+        check("3.1.0" in main_skill.read_text(encoding="utf-8"), "main skill version is 3.1.0", errors)
     except Exception as exc:
         check(False, f"main skill frontmatter ({exc})", errors)
 
