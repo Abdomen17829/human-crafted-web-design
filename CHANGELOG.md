@@ -4,12 +4,12 @@
 
 ### Added
 - Agent-orchestrated Design Studio workflow with a Creative Technical Director and nine specialist roles.
-- Native Codex custom subagents in TOML and Claude Code subagents in Markdown.
+- Native Codex custom subagents in TOML, Claude Code subagents in Markdown, and OpenCode subagents in native Markdown format.
 - Twelve embedded, task-focused Agent Skills for discovery, research, art direction, UX, design systems, motion, 3D, frontend, assets/content, accessibility/localization, performance, and QA.
 - Delegation protocols, file-ownership guidance, parallelization rules, and sequential fallbacks for clients without subagents.
 - Motion system engineering reference with technology selection, lifecycle, responsive behavior, and reduced-motion requirements.
 - Design system, source research, asset provenance, and creative development references.
-- Installer that exports the main skill, sibling skills, and supported native agent definitions into a project.
+- Cross-platform installer that exports the main skill, 12 sibling skills, and supported native agent definitions for Codex, Claude Code, and OpenCode into a project.
 
 ### Improved
 - Main skill now orchestrates the full lifecycle from reconnaissance to evidence-based handoff.
