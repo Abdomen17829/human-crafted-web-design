@@ -152,7 +152,7 @@ python human-crafted-web-design/scripts/quality_audit.py <project-or-showcase-pa
 
 Install the complete pack, embedded skills, and native specialist agents:
 ```bash
-python human-crafted-web-design/scripts/install.py --target . --platform both
+python human-crafted-web-design/scripts/install.py --target . --platform all
 ```
 
-The installer preserves existing files by default. Use `--force` only when intentionally replacing installed copies. The native profiles target Codex (`.codex/agents/*.toml`), Claude Code (`.claude/agents/*.md`), and OpenCode (`.opencode/agents/*.md`). Use `--platform all` to install all three native formats; `both` remains Codex + Claude Code. Other compatible clients can use the portable role briefs and main orchestrator.
+The installer targets Codex (.agents/skills + .codex/agents), Claude Code (.claude/skills + .claude/agents), and OpenCode (.opencode/skills + .opencode/agents). Use --platform both for Codex + Claude Code, or --platform all for all three (the default). It preserves existing files by default. Use `--force` only when intentionally replacing installed copies. The native profiles target Codex (`.codex/agents/*.toml`), Claude Code (`.claude/agents/*.md`), and OpenCode (`.opencode/agents/*.md`). Use `--platform all` to install all three native formats; `both` remains Codex + Claude Code. Other compatible clients can use the portable role briefs and main orchestrator.
