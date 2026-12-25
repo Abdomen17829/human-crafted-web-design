@@ -20,6 +20,11 @@ def copy_tree(source: Path, destination: Path, force: bool, counters: dict[str, 
         relative = item.relative_to(source)
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
+        # Running the installer from an already-installed skill can make source
+        # and destination identical. Never attempt to overwrite a file with itself.
+        if item.resolve() == target.resolve():
+            counters["skipped"] += 1
+            continue
         existed = target.exists()
         if existed and not force:
             counters["skipped"] += 1
