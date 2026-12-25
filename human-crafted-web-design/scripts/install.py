@@ -20,11 +20,12 @@ def copy_tree(source: Path, destination: Path, force: bool, counters: dict[str, 
         relative = item.relative_to(source)
         target = destination / relative
         target.parent.mkdir(parents=True, exist_ok=True)
-        if target.exists() and not force:
+        existed = target.exists()
+        if existed and not force:
             counters["skipped"] += 1
             continue
         shutil.copy2(item, target)
-        counters["updated" if target.exists() else "created"] += 1
+        counters["updated" if existed else "created"] += 1
 
 
 def main() -> int:
