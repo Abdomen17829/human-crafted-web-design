@@ -18,7 +18,7 @@ It does not disguise AI authorship or game AI detectors. It addresses the causes
 - **Creative Technical Director:** a lead orchestrator that plans the workflow, delegates bounded work, resolves conflicts, integrates output, and owns the final quality gate.
 - **9 specialist agents:** Product Strategist, Reference Researcher, Art Director, UX Architect, Motion Designer, Frontend Engineer, Creative Developer, Accessibility Auditor, and QA Engineer.
 - **12 embedded skills:** task-specific workflows that can be loaded independently instead of stuffing every instruction into one giant prompt.
-- **Native agent profiles:** Codex custom agents (TOML) and Claude Code subagents (Markdown), with portable role briefs for other compatible clients.
+- **Native agent profiles:** Codex custom agents (TOML), Claude Code subagents (Markdown), and native OpenCode subagents/skills, with portable role briefs for other compatible clients.
 - **Research and reference system:** source evaluation, current official documentation checks, design systems, frontend patterns, motion libraries, and asset provenance.
 - **Motion and creative development:** CSS/Web Animations, Motion, GSAP, Lottie/Rive, SVG, Three.js and React Three Fiber selection guidance—with reduced-motion and fallback requirements.
 - **Quality and evidence:** a weighted 100-point quality gate, hard-stop defects, a dependency-free static HTML audit, and a browser QA protocol.
@@ -38,9 +38,9 @@ After the skills CLI installs the main skill, run the bundled installer from the
 
 Clone or download this repository, then run from its root:
 
-    python human-crafted-web-design/scripts/install.py --target . --platform both
+    python human-crafted-web-design/scripts/install.py --target . --platform all
 
-This exports the main skill and 12 sibling skills into .agents/skills/ for Codex and .claude/skills/ for Claude Code; it also installs 9 Codex agents into .codex/agents/ and 9 Claude Code agents into .claude/agents/.
+This exports the main skill and 12 sibling skills into .agents/skills/ (Codex), .claude/skills/ (Claude Code), and .opencode/skills/ (OpenCode). It also installs 9 native agents into .codex/agents/, .claude/agents/, and .opencode/agents/.
 
 Existing files are preserved by default. Add --force only when intentionally replacing existing copies. Reload your coding agent after installation.
 
@@ -48,6 +48,9 @@ Install only one native agent set:
 
     python human-crafted-web-design/scripts/install.py --target . --platform codex
     python human-crafted-web-design/scripts/install.py --target . --platform claude
+    python human-crafted-web-design/scripts/install.py --target . --platform opencode
+
+Use --platform both for Codex + Claude Code, or --platform all for all three platforms. OpenCode reads Markdown subagents from .opencode/agents/ and skills from .opencode/skills/. No model is hard-coded in its profiles, so subagents inherit the parent session model. See the [official OpenCode agent](https://opencode.ai/docs/agents) and [skill](https://opencode.ai/docs/skills) docs.
 
 The main skill also works without native subagents: clients without delegation support use its sequential specialist workflow. No model or provider is hard-coded; each agent inherits the host configuration.
 
