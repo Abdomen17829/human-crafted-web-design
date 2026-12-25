@@ -39,7 +39,7 @@ def frontmatter(path: Path) -> dict[str, str]:
     for key in ("name", "description"):
         match = re.search(rf"^{key}:\s*(.+?)\s*$", block, re.MULTILINE)
         if match:
-            values[key] = match.group(1).strip().strip("\\"'")
+            values[key] = match.group(1).strip().strip('"').strip("'")
     if not values.get("name"):
         raise ValueError("missing name")
     if not values.get("description"):
