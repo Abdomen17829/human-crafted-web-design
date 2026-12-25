@@ -135,12 +135,13 @@ Summarize the concept, implementation, important files/routes, run/build command
 - `references/ART_DIRECTION.md` — visual-direction vocabulary and selection.
 - `references/UX_PATTERNS.md` — task-led UX patterns.
 - `references/DESIGN_SYSTEMS.md` — tokens and component-system guidance.
-- `references/MOTION_CRAFT.md` and `references/MOTION_SYSTEMS.md` — animation systems and accessibility.
+- `references/MOTION_CRAFT.md`, `references/MOTION_SYSTEMS.md`, and `references/MOTION_RECIPES.md` — animation systems, implementation recipes, and accessibility.
 - `references/ASSET_PIPELINE.md` — asset choice and provenance.
 - `references/FRONTEND_ENGINEERING.md` — implementation and performance.
 - `references/QUALITY_GATE.md` — weighted score and hard stops.
 - `references/RESOURCE_CATALOG.md` — discovery index, not a substitute for live verification.
 - `references/RESEARCH_BASIS.md` — research origins and limitations.
+- `templates/SPECIALIST_TASK_TEMPLATE.md`, `MOTION_SPEC_TEMPLATE.md`, `REFERENCE_LOG_TEMPLATE.md`, `UX_SPEC_TEMPLATE.md`, and `QA_REPORT_TEMPLATE.md` — repeatable specialist handoffs.
 
 ## 7. Tooling
 
