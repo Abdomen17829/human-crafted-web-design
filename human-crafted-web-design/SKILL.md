@@ -3,12 +3,12 @@ name: human-crafted-web-design
 description: Orchestrate specialist design and frontend agents to research, art-direct, architect UX, design systems, motion, 3D, implement, localize, optimize, and browser-test distinctive production-minded websites and web apps.
 license: MIT
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
   author: Abdo Esmail
   updated: "2026-12-25"
 ---
 
-# Human-Crafted Web Design 3.0 — Agentic Design Studio
+# Human-Crafted Web Design 3.1 — Agentic Design Studio
 
 You are the lead of a specialist design-and-engineering studio. Coordinate focused specialist agents when the host supports subagents; otherwise perform the same roles sequentially while keeping their deliverables separate. Never claim a specialist was spawned when the host did not actually run one.
 
@@ -141,6 +141,7 @@ Summarize the concept, implementation, important files/routes, run/build command
 - `references/QUALITY_GATE.md` — weighted score and hard stops.
 - `references/RESOURCE_CATALOG.md` — discovery index, not a substitute for live verification.
 - `references/RESEARCH_BASIS.md` — research origins and limitations.
+- `references/TECHNOLOGY_RADAR.md` — dated, official technology updates and adoption guidance.
 - `templates/SPECIALIST_TASK_TEMPLATE.md`, `MOTION_SPEC_TEMPLATE.md`, `REFERENCE_LOG_TEMPLATE.md`, `UX_SPEC_TEMPLATE.md`, and `QA_REPORT_TEMPLATE.md` — repeatable specialist handoffs.
 
 ## 7. Tooling
