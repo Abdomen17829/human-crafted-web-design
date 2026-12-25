@@ -24,5 +24,16 @@ jobs:
       - name: Validate skill and agent pack
         run: python human-crafted-web-design/scripts/validate_skill_pack.py
 
+      - name: Smoke-test full pack installer
+        run: |
+          target="$(mktemp -d)"
+          python human-crafted-web-design/scripts/install.py --target "$target" --platform both
+          test -f "$target/.agents/skills/human-crafted-web-design/SKILL.md"
+          test -f "$target/.agents/skills/motion-animation/SKILL.md"
+          test -f "$target/.codex/agents/motion_designer.toml"
+          test -f "$target/.claude/skills/human-crafted-web-design/SKILL.md"
+          test -f "$target/.claude/skills/browser-qa-review/SKILL.md"
+          test -f "$target/.claude/agents/motion-designer.md"
+
       - name: Audit showcase
         run: python human-crafted-web-design/scripts/quality_audit.py showcase --json
