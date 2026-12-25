@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 import re
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS_DIR = ROOT / "skills"
 CODEX_DIR = ROOT / "agents" / "codex"
 CLAUDE_DIR = ROOT / "agents" / "claude"
+OPENCODE_DIR = ROOT / "agents" / "opencode"
 REQUIRED_REFERENCES = (
     "AGENT_ORCHESTRATION.md",
     "REFERENCE_RESEARCH.md",
@@ -36,16 +36,15 @@ def frontmatter(path: Path) -> dict[str, str]:
         raise ValueError("unterminated YAML frontmatter")
     block = text[4:end]
     values: dict[str, str] = {}
-    for key in ("name", "description"):
+    for key in ("name", "description", "mode"):
         match = re.search(rf"^{key}:\s*(.+?)\s*$", block, re.MULTILINE)
         if match:
             values[key] = match.group(1).strip().strip('"').strip("'")
-    if not values.get("name"):
-        raise ValueError("missing name")
-    if not values.get("description"):
-        raise ValueError("missing description")
+    for key in ("name", "description"):
+        if not values.get(key):
+            raise ValueError(f"missing {key}")
     if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", values["name"]):
-        raise ValueError(f"invalid Agent Skills name: {values['name']}")
+        raise ValueError(f"invalid name: {values['name']}")
     return values
 
 
@@ -71,9 +70,8 @@ def main() -> int:
         try:
             embedded_names.append(frontmatter(path)["name"])
         except Exception as exc:
-            errors.append(f"{path.relative_to(ROOT)}: {exc}")
-            print("FAIL " + f"{path.relative_to(ROOT)}: {exc}")
-    check(len(embedded) >= 12, f"at least 12 embedded skills found ({len(embedded)})", errors)
+            check(False, f"{path.relative_to(ROOT)}: {exc}", errors)
+    check(len(embedded) == 12, f"12 embedded skills found ({len(embedded)})", errors)
     check(len(embedded_names) == len(set(embedded_names)), "embedded skill names are unique", errors)
 
     for name in REQUIRED_REFERENCES:
@@ -81,36 +79,42 @@ def main() -> int:
 
     codex_agents = sorted(CODEX_DIR.glob("*.toml")) if CODEX_DIR.exists() else []
     claude_agents = sorted(CLAUDE_DIR.glob("*.md")) if CLAUDE_DIR.exists() else []
+    opencode_agents = sorted(OPENCODE_DIR.glob("*.md")) if OPENCODE_DIR.exists() else []
+
     codex_names: list[str] = []
     for path in codex_agents:
         text = path.read_text(encoding="utf-8")
-        values = {}
-        for key in ("name", "description", "developer_instructions"):
-            m = re.search(rf"^{key}\s*=\s*(.+)$", text, re.MULTILINE)
-            if m:
-                values[key] = m.group(1)
-        valid = len(values) == 3
-        check(valid, f"Codex profile fields: {path.name}", errors)
+        valid = all(re.search(rf"^{key}\s*=", text, re.MULTILINE) for key in ("name", "description", "developer_instructions"))
+        check(bool(valid), f"Codex profile fields: {path.name}", errors)
         if valid:
-            codex_names.append(re.search(r'^name\s*=\s*"([^"]+)"', text, re.MULTILINE).group(1).replace("_", "-"))
+            match = re.search(r'^name\s*=\s*"([^"]+)"', text, re.MULTILINE)
+            if match:
+                codex_names.append(match.group(1).replace("_", "-"))
         try:
-            import tomllib  # Python 3.11+
+            import tomllib
             tomllib.loads(text)
         except ModuleNotFoundError:
             pass
         except Exception as exc:
             check(False, f"Codex TOML syntax: {path.name} ({exc})", errors)
 
-    claude_names: list[str] = []
-    for path in claude_agents:
-        try:
-            claude_names.append(frontmatter(path)["name"])
-        except Exception as exc:
-            check(False, f"Claude profile {path.name} ({exc})", errors)
+    def check_markdown_agents(paths: list[Path], label: str, require_subagent: bool = False) -> list[str]:
+        names: list[str] = []
+        for path in paths:
+            try:
+                meta = frontmatter(path)
+                if require_subagent and meta.get("mode") != "subagent":
+                    raise ValueError("mode must be subagent")
+                names.append(meta["name"])
+            except Exception as exc:
+                check(False, f"{label} profile {path.name} ({exc})", errors)
+        check(len(paths) == 9, f"9 {label} agents found ({len(paths)})", errors)
+        return names
 
-    check(len(codex_agents) >= 9, f"at least 9 Codex agents found ({len(codex_agents)})", errors)
-    check(len(claude_agents) >= 9, f"at least 9 Claude agents found ({len(claude_agents)})", errors)
-    check(set(codex_names) == set(claude_names), "Codex and Claude agent rosters match", errors)
+    claude_names = check_markdown_agents(claude_agents, "Claude")
+    opencode_names = check_markdown_agents(opencode_agents, "OpenCode", require_subagent=True)
+    check(len(codex_agents) == 9, f"9 Codex agents found ({len(codex_agents)})", errors)
+    check(set(codex_names) == set(claude_names) == set(opencode_names), "Codex, Claude and OpenCode agent rosters match", errors)
 
     installer = ROOT / "scripts" / "install.py"
     try:
@@ -119,7 +123,10 @@ def main() -> int:
     except Exception as exc:
         check(False, f"installer Python syntax ({exc})", errors)
 
-    print(f"\nEmbedded skills: {len(embedded)} | Codex agents: {len(codex_agents)} | Claude agents: {len(claude_agents)}")
+    print(
+        f"\nEmbedded skills: {len(embedded)} | Codex agents: {len(codex_agents)}"
+        f" | Claude agents: {len(claude_agents)} | OpenCode agents: {len(opencode_agents)}"
+    )
     print("Validation: " + ("PASS" if not errors else f"FAIL ({len(errors)} issue(s))"))
     return 1 if errors else 0
 
